@@ -24,4 +24,4 @@ When I'm not coding, I enjoy music, gaming, and learning new things.
 
 > "The only way to do great work is to love what you do."
 n
-b
+
